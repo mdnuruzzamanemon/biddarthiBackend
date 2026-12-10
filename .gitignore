@@ -1,4 +1,6 @@
 /node_modules
 
 # env files (secrets - never commit)
-config.bat
+
+# env files (secrets - never commit)
+.env*
